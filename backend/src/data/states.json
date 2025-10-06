@@ -1,0 +1,121 @@
+[
+  {
+    "slug": "kerala",
+    "name": "Kerala",
+    "capital": "Thiruvananthapuram",
+    "region": "South",
+    "bestTime": "October to March",
+    "themes": ["nature", "backwaters", "culture", "ayurveda"],
+    "topCities": ["Kochi", "Munnar", "Alleppey", "Kovalam", "Wayanad"],
+    "highlights": [
+      "Backwater cruises in Alleppey",
+      "Tea gardens of Munnar",
+      "Periyar wildlife sanctuary",
+      "Kathakali and Kalaripayattu shows"
+    ],
+    "food": ["Appam & Stew", "Puttu & Kadala", "Kerala Sadhya", "Fish Moilee"],
+    "avgDailyCostINR": 2500,
+    "thumbnail": "https://images.unsplash.com/photo-1548013146-72479768bada",
+    "description": "Kerala, known as God’s Own Country, is famed for serene backwaters, lush hills, vibrant culture, and Ayurvedic wellness.",
+    "map": { "lat": 10.8505, "lng": 76.2711 }
+  },
+  {
+    "slug": "rajasthan",
+    "name": "Rajasthan",
+    "capital": "Jaipur",
+    "region": "West",
+    "bestTime": "October to March",
+    "themes": ["heritage", "desert", "culture", "palaces"],
+    "topCities": ["Jaipur", "Udaipur", "Jaisalmer", "Jodhpur", "Pushkar"],
+    "highlights": [
+      "Amber Fort and City Palace",
+      "Thar Desert safaris",
+      "Lakes of Udaipur",
+      "Mehrangarh Fort"
+    ],
+    "food": ["Dal Baati Churma", "Laal Maas", "Ghevar"],
+    "avgDailyCostINR": 2300,
+    "thumbnail": "https://images.unsplash.com/photo-1544735716-392fe2489ffa",
+    "description": "Rajasthan offers regal forts, golden deserts, and vibrant folk culture for heritage lovers.",
+    "map": { "lat": 27.0238, "lng": 74.2179 }
+  },
+  {
+    "slug": "himachal-pradesh",
+    "name": "Himachal Pradesh",
+    "capital": "Shimla",
+    "region": "North",
+    "bestTime": "March to June, September to November",
+    "themes": ["mountains", "adventure", "nature"],
+    "topCities": ["Manali", "Shimla", "Dharamshala", "Kasol", "Spiti"],
+    "highlights": [
+      "Himalayan treks",
+      "Paragliding in Bir Billing",
+      "Spiti Valley road trip"
+    ],
+    "food": ["Dham", "Siddu", "Trout Fish"],
+    "avgDailyCostINR": 2200,
+    "thumbnail": "https://images.unsplash.com/photo-1464820453369-31d2c0b651af",
+    "description": "Himachal is a paradise of valleys, snow peaks, and charming hill towns perfect for adventure and nature.",
+    "map": { "lat": 31.1048, "lng": 77.1734 }
+  },
+  {
+    "slug": "goa",
+    "name": "Goa",
+    "capital": "Panaji",
+    "region": "West",
+    "bestTime": "November to February",
+    "themes": ["beach", "nightlife", "heritage"],
+    "topCities": ["Calangute", "Baga", "Panaji", "Old Goa"],
+    "highlights": ["Beaches and shacks", "Basilica of Bom Jesus", "Dudhsagar Falls"],
+    "food": ["Pork Vindaloo", "Bebinca", "Fish Curry Rice"],
+    "avgDailyCostINR": 2600,
+    "thumbnail": "https://images.unsplash.com/photo-1603262110263-fb0112e7cc33",
+    "description": "Goa blends golden beaches, Portuguese heritage, and a vibrant food and music scene.",
+    "map": { "lat": 15.2993, "lng": 74.1240 }
+  },
+  {
+    "slug": "tamil-nadu",
+    "name": "Tamil Nadu",
+    "capital": "Chennai",
+    "region": "South",
+    "bestTime": "November to March",
+    "themes": ["temples", "heritage", "hills"],
+    "topCities": ["Chennai", "Madurai", "Ooty", "Kodaikanal", "Mahabalipuram"],
+    "highlights": ["Meenakshi Amman Temple", "UNESCO sites of Mahabalipuram", "Nilgiri hills"],
+    "food": ["Idli Dosa", "Chettinad", "Filter Coffee"],
+    "avgDailyCostINR": 2000,
+    "thumbnail": "https://images.unsplash.com/photo-1578926374602-45b6ba8b1c6d",
+    "description": "Tamil Nadu is famed for Dravidian temples, classical arts, and scenic hill stations.",
+    "map": { "lat": 11.1271, "lng": 78.6569 }
+  },
+  {
+    "slug": "uttarakhand",
+    "name": "Uttarakhand",
+    "capital": "Dehradun",
+    "region": "North",
+    "bestTime": "March to June, September to November",
+    "themes": ["mountains", "pilgrimage", "adventure"],
+    "topCities": ["Rishikesh", "Haridwar", "Nainital", "Auli", "Mussoorie"],
+    "highlights": ["Char Dham", "Yoga and rafting in Rishikesh", "Valley of Flowers"],
+    "food": ["Aloo Ke Gutke", "Kafuli"],
+    "avgDailyCostINR": 2100,
+    "thumbnail": "https://images.unsplash.com/photo-1562347811-5c5a4910910e",
+    "description": "Land of Gods with Himalayan peaks, sacred rivers, and serene hill towns.",
+    "map": { "lat": 30.0668, "lng": 79.0193 }
+  },
+  {
+    "slug": "ladakh",
+    "name": "Ladakh",
+    "capital": "Leh",
+    "region": "North",
+    "bestTime": "June to September",
+    "themes": ["high-altitude", "adventure", "monasteries"],
+    "topCities": ["Leh", "Nubra", "Pangong", "Tso Moriri"],
+    "highlights": ["Pangong Lake", "Khardung La", "Hemis Monastery"],
+    "food": ["Thukpa", "Momos", "Butter Tea"],
+    "avgDailyCostINR": 3000,
+    "thumbnail": "https://images.unsplash.com/photo-1518665750801-883c42b8963a",
+    "description": "Dramatic landscapes, blue lakes, and Buddhist monasteries define Ladakh.",
+    "map": { "lat": 34.2268, "lng": 77.5619 }
+  }
+]
